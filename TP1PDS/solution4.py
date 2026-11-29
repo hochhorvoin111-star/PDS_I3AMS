@@ -38,3 +38,4 @@ def safe_int(text):
 
 for sample in ["42", " -8 ", "3.9", "abc", ""]:
     print(repr(sample), "->", safe_int(sample))
+
