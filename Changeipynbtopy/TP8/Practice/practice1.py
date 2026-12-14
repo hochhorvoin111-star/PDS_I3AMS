@@ -21,7 +21,7 @@ class Circle(Shape):
     def area(self):
         return 3.14159 * self.radius ** 2
 
-    def parimeter(self):
+    def perimeter(self):
         return 2 * 3.14159 * self.radius
 
 class Rectangle(Shape):
@@ -51,14 +51,14 @@ class Triangle(Shape):
         return math.sqrt(s * (s - self.a) * (s - self.a) * (s - self.c))
     
 # Create one object from each child class
-circle = Circle(5)
+circle = Circle(radius=5)
 rectangle = Rectangle(6, 4)
 triangle = Triangle(3, 4, 5)
 
 # Display the results
 print("Circle")
-print("  Area:", round(circle.area(), 2))
-print("  Perimeter:", round(circle.perimeter(), 2))
+print("  Area:", circle.area())
+print("  Perimeter:", circle.perimeter())
 
 print("Rectangle")
 print("  Area:", rectangle.area())
