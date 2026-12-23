@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TD3_Hypothesis_Testing</title>
+    <style>
+        @page { size: A4; margin: 0;}
+
+        html { background: #ccc; }
+
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .page {
+            box-sizing: border-box;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            padding: 15mm 20mm;
+            background: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header, footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 17px;
+        }
+        header { padding-bottom: 4px; border-bottom: 1px solid #555; }
+        footer { margin-top: auto; padding-top: 5px; border-top: 1px solid #555; }
+        .page-number { margin-left: 18px; }
+
+        .title { text-align: center; margin: 35px 0; }
+        .title h1 { color: #14306b; margin: 0 0 5px; font-size: 28px; }
+        .title p { margin: 0; font-size: 20px; }
+
+        main { font-size: 16px; line-height: 1.35; margin-bottom: 20px; }
+        h2 {
+            color: #14306b;
+            font-size: 19px;
+            margin: 0 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #14306b;
+        }
+        .questions { padding-left: 22px; }
+        .questions > li { margin-bottom: 12px; text-align: justify; }
+        .questions > li::marker { font-weight: bold; }
+        .sub { list-style-type: lower-alpha; margin-top: 8px; }
+        .sub li { margin-bottom: 4px; }
+        .sub li::marker { content: "(" counter(list-item, lower-alpha) ")  "; }
+        .center { text-align: center; }
+
+                @media print {
+            html { background: white; }
+            body { margin: 0; min-height: 296mm; }
+        }
+        h3 {
+            color: #0f766e;     
+            font-size: 16px;
+            margin: 16px 0 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+    <header>
+        <span>Institute of Technology of Cambodia</span>
+        <span>Statistics</span>
+    </header>
+
+    <div class="title">
+        <h1>I3&ndash; TD3</h1>
+        <p>(Hypothesis Testing on a Single Sample)</p>
+    </div>
+
+    <main>
+        <h2>Part A. Hypotheses and Errors</h2>
+        <ol class="questions">
+            <li><b>Setting up hypotheses.</b> For each claim, state the null hypothesis <i>H</i><sub>0</sub>and the alternative hypothesis <i>H</i><sub>1</sub> , and say whether the test is left-tailed, right-tiled or two-tiled.
+                <ol class="sub">
+                    <li>The average age of first-year medical students is at least 27 years.</li>
+                    <li>The average experience of a professional basketball player is 4.71 seasons.</li>
+                    <li>The average number of monthly internet sessions at home has incerased from 36.</li>
+                    <li>A supplier claims that at most 5% of its bolts are defective</li>
+                    <li>The standard deviation of the fill volume of bottling machine is 0.03 ounce or less.</li>
+                </ol>
+            </li>
+            <li><b>Type I and Type II error.</b> A pharmaceutical company tests anew drug that is claimed to reduce blood pressure:
+                <p class="center"><i>H</i><sub>0</sub> : the drug has no effect &emsp; vs &emsp; <i>H</i><sub>1</sub> : the drug reduce blood pressure.</p>
+                <ol class="sub">
+                    <li>In words, what would a Type I error be? A Type II error?</li>
+                    <li>Which error is more serious for patients? Which is more serious for the company? Explain.</li>
+                    <li>The company wants to make <i>&alpha;</i> very small. What is the consequence for <i>&beta;</i> if the sample size stays the same? How cam both errors be reduced?</li>
+                    <li>The study givea <i>P</i>-value of 0.03. A manager says: "There is a 3% probalility that the drug has no effect." Comment.</li>
+                </ol>
+            </li>
+            <li><b>Computing <i>&alpha;</i> and power from a rule (proportion).</b> Let <i>p</i> be the proportion of defectives in a manufacturing process. To test <i>H</i><sub>0</sub> : <i>p</i> &le; &frac14; versus <i>H</i><sub>1</sub> &gt; &frac14; a random sample of 5 items is taken, and <i>H</i><sub>0</sub> is rejected if the number of defectives <i>X</i> is 4 or more.
+                <ol class="sub">
+                    <li>What is the distribution of <i>X</i>? Compute the significance level <i>&alpha;</i> = <i>P</i>(<i>X</i> &ge; 4 | <i>p</i> = &frac14;).</li>
+                    <li>Compute the probability of rejecting <i>H</i><sub>0</sub> when <i>p</i> = &frac15; and when <i>p</i> = &frac12;.</li>
+                    <li>Is this a good test? What would you change to improve it?</li>
+                </ol>
+            </li>
+        </ol>
+        <h2>Part B. Tests about a Population Mean</h2>
+        <h3>B.1 <b><i>&sigma;</i> known (<i>z</i>-test) and sample size</b></h3>
+        <ol class="questions" start="4">
+            <li><b>Melting point of vegetable oil.</b> The melting point of each of 16 samples of a brand of hydrgenated vegatable oil was determined, giving</li>
+
+        </ol>
+    </main>
+    <footer>
+        <div>
+            <span>Department of Applied Mathematics and Statistics</span>
+            <span class="page-number">1</span>
+        </div>
+        <span>2026&ndash;2027</span>
+    </footer>
+    </div>
+</body>
+</html>
