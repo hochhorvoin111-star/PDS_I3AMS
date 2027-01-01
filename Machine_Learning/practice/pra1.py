@@ -1,3 +1,5 @@
+"""Explore the Iris data"""
+
 import matplotlib.pyplot as plt
 from sklearn.datasets import load_iris
 
